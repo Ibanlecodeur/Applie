@@ -1,0 +1,11 @@
+# Waste Management Application
+
+## Requirements
+
+- Flask
+- SQLAlchemy
+- Flask-RESTful
+- pandas
+- scikit-learn
+- numpy
+- other necessary libraries...
